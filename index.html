@@ -258,25 +258,28 @@
     <main class="flex-grow p-6">
         <div class="timeline-container">
             <div id="timeline" class="timeline">
-                <!-- Timeline items will be dynamically loaded here -->
-            </div>
+                </div>
         </div>
         <div class="loading-spinner" id="loadingSpinner"></div>
         <div id="errorMessage" class="text-center text-red-600 mt-4 hidden">
             Failed to load timeline data. Please try again later.
         </div>
     </main>
+    <footer class="bg-gray-800 text-white p-4 mt-8 text-center">
+        <p class="text-sm">Team Members:</p>
+        <p class="text-sm">
+            Neeraj Nair (RA2311003011020), Vipul Gupta (RA2311003011026),
+            Aryan Gupta (RA2311003011036), Alika Kumar Sai Teja (RA2311003011037)
+        </p>
+    </footer>
 
-    <!-- Modal for detailed artifact information -->
     <div id="artifactModal" class="modal">
         <div class="modal-content">
             <span class="close-button" id="closeModalBtn">&times;</span>
             <img id="modalImage" class="modal-image" src="" alt="Artifact Image">
             <h2 id="modalTitle" class="modal-title"></h2>
             <p id="modalSubtitle" class="modal-subtitle"></p>
-            <p id="modalTimeframe" class="modal-timeframe"></p> <!-- New element for timeframe -->
-
-            <h3 class="modal-section-title">Period Overview</h3>
+            <p id="modalTimeframe" class="modal-timeframe"></p> <h3 class="modal-section-title">Period Overview</h3>
             <p id="modalPeriodOverview" class="modal-text"></p>
 
             <h3 class="modal-section-title">Description</h3>
